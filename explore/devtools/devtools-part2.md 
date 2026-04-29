@@ -1,0 +1,3 @@
+1. The bug was that the website took in the numbers as strings and so the numbers were
+concatenated.
+2. I fixed it by typecasting the strings to numbers.
